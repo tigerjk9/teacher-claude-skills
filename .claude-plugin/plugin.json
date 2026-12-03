@@ -1,0 +1,13 @@
+{
+  "name": "teacher-claude-skills",
+  "version": "1.0.0",
+  "description": "초등 교무실 업무용 Claude 스킬 모음: 한글(HWP·HWPX) 문서 읽기·변환·작성, 공문서 양식 보고서, AI 리터러시 학습지, 시수 편제, 회의록, 부스 영상",
+  "author": {
+    "name": "Dot_connector",
+    "url": "https://tigerjk9.github.io"
+  },
+  "homepage": "https://github.com/tigerjk9/teacher-claude-skills",
+  "repository": "https://github.com/tigerjk9/teacher-claude-skills",
+  "license": "MIT",
+  "keywords": ["hwp", "hwpx", "한글", "학교", "교사", "공문", "education", "korean"]
+}
